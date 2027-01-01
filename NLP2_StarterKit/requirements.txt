@@ -1,6 +1,0 @@
-# Install inside a Python 3.12 virtual environment.
-# BF16 inference needs vLLM; NF4 inference also needs PEFT and bitsandbytes.
-vllm==0.33.0
-peft==0.21.2
-bitsandbytes==0.50.2
-accelerate==1.12.0
